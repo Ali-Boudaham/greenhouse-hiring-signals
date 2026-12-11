@@ -1,0 +1,21 @@
+{
+  "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+  "actorSpecification": 1,
+  "name": "greenhouse-hiring-signals",
+  "title": "Greenhouse Hiring Signals",
+  "description": "Monitor public Greenhouse job boards for changes.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "ts-empty",
+    "generatedBy": "Codex with GPT-6"
+  },
+  "inputSchema": "./input_schema.json",
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Greenhouse Hiring Signals",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "boards": {
+      "title": "Greenhouse board tokens",
+      "type": "array",
+      "description": "Public board tokens, up to 50. Example: gitlab.",
+      "editor": "stringList",
+      "prefill": [
+        "gitlab"
+      ]
+    },
+    "monitorId": {
+      "title": "Monitor ID",
+      "type": "string",
+      "description": "Stable ID for this watchlist; use a different ID for each schedule.",
+      "default": "default",
+      "prefill": "demo",
+      "editor": "textfield"
+    }
+  },
+  "required": [
+    "boards"
+  ]
+}
