@@ -1,8 +1,8 @@
 {
-    "name": "ts-empty",
-    "version": "0.0.1",
+    "name": "greenhouse-hiring-signals",
+    "version": "0.1.0",
     "type": "module",
-    "description": "This is an example of an Apify Actor.",
+    "description": "Monitor public Greenhouse job boards",
     "engines": {
         "node": ">=22"
     },
@@ -31,8 +31,7 @@
         "lint:fix": "eslint --fix",
         "format": "prettier --write .",
         "format:check": "prettier --check .",
-        "test": "vitest run"
+        "test": "vitest run src/logic.test.ts"
     },
-    "author": "It's not you it's me",
     "license": "ISC"
 }
