@@ -20,7 +20,7 @@ The Actor reads the public Greenhouse API only, without browser, login or proxy.
 
 ## Pricing status
 
-There is currently no creator fee. Apify platform usage charges may apply to your account. Pay-per-event pricing may be introduced later; any change will be shown on the Actor pricing page.
+Pay $0.01 for each successfully delivered board summary ($10 per 1,000 board checks). There is no Actor-start fee and no charge for invalid, blocked, or failed board checks. The event price includes platform usage. Set a maximum charge per run in Apify run options.
 
 ## FAQs
 
@@ -35,4 +35,5 @@ There is currently no creator fee. Apify platform usage charges may apply to you
 **What if a board fails?** It is logged, its last good baseline remains intact, and processing continues for the other boards. Inspect logs for missing boards.
 
 Not affiliated with Greenhouse or GitLab.
+
 
