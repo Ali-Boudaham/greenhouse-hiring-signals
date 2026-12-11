@@ -1,0 +1,302 @@
+[
+  {
+    "query": "sitemap",
+    "title": "Sitemap Extractor",
+    "url": "https://apify.com/apify/sitemap-extractor",
+    "users30d": 57,
+    "rating": 3.2406567928338395,
+    "reviews": 8,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.0005},\"BRONZE\":{\"tieredEventPriceUsd\":0.0003},\"SILVER\":{\"tieredEventPriceUsd\":0.0002},\"GOLD\":{\"tieredEventPriceUsd\":0.0001}},\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "sitemap",
+    "title": "Sitemap Extractor: Website → All URLs (sitemap.xml parser)",
+    "url": "https://apify.com/boxbox10/sitemap-extractor",
+    "users30d": 37,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "FREE",
+    "events": "null"
+  },
+  {
+    "query": "sitemap",
+    "title": "Sitemap URL Extractor",
+    "url": "https://apify.com/onescales/sitemap-url-extractor",
+    "users30d": 8,
+    "rating": 5.000000000000001,
+    "reviews": 3,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.03},\"BRONZE\":{\"tieredEventPriceUsd\":0.0028},\"SILVER\":{\"tieredEventPriceUsd\":0.0026},\"GOLD\":{\"tieredEventPriceUsd\":0.001}},\"isPrimaryEvent\":true},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05}}"
+  },
+  {
+    "query": "rss feed",
+    "title": "Instagram API Scraper",
+    "url": "https://apify.com/apify/instagram-api-scraper",
+    "users30d": 770,
+    "rating": 2.9954051752023174,
+    "reviews": 34,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"result\":{\"eventTitle\":\"Result\",\"eventDescription\":\"Each result written to the dataset by the URL.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.0023},\"BRONZE\":{\"tieredEventPriceUsd\":0.002},\"SILVER\":{\"tieredEventPriceUsd\":0.0017},\"GOLD\":{\"tieredEventPriceUsd\":0.0014}},\"isPrimaryEvent\":true},\"actor-start\":{\"eventTitle\":\"Actor start\",\"eventDescription\":\"Flat fee for starting an Actor run.\",\"isOneTimeEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.001},\"BRONZE\":{\"tieredEventPriceUsd\":0.001},\"SILVER\":{\"tieredEventPriceUsd\":0.001},\"GOLD\":{\"tieredEventPriceUsd\":0.001}}},\"search-result\":{\"eventTitle\":\"Search result\",\"eventDescription\":\"Each search result written to the dataset by the Search query.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.006},\"BRONZE\":{\"tieredEventPriceUsd\":0.005},\"SILVER\":{\"tieredEventPriceUsd\":0.0043},\"GOLD\":{\"tieredEventPriceUsd\":0.0035}}},\"filter-applied\":{\"eventTitle\":\"Add-on: Date filter\",\"eventDescription\":\"Extra cost per post scraped with a date filter.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.0013},\"BRONZE\":{\"tieredEventPriceUsd\":0.001},\"SILVER\":{\"tieredEventPriceUsd\":0.0009},\"GOLD\":{\"tieredEventPriceUsd\":0.0007}}}}"
+  },
+  {
+    "query": "rss feed",
+    "title": "RSS & Atom Feed Reader - Monitor Any Feed at Scale",
+    "url": "https://apify.com/santamaria-automations/rss-feed-reader",
+    "users30d": 72,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"enrichment-start\":{\"eventTitle\":\"Actor run started\",\"eventDescription\":\"Charged once per actor run\",\"isOneTimeEvent\":true,\"eventPriceUsd\":0.001},\"enrichment-result\":{\"eventTitle\":\"Feed parsed\",\"eventDescription\":\"Per feed parsed with all items\",\"isOneTimeEvent\":false,\"isPrimaryEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.002},\"BRONZE\":{\"tieredEventPriceUsd\":0.0018},\"SILVER\":{\"tieredEventPriceUsd\":0.0016},\"GOLD\":{\"tieredEventPriceUsd\":0.0014}}}}"
+  },
+  {
+    "query": "rss feed",
+    "title": "RSS Feed Reader: RSS, Atom & JSON Feeds to JSON",
+    "url": "https://apify.com/automation-lab/rss-feed-reader",
+    "users30d": 39,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"start\":{\"eventTitle\":\"Start\",\"eventDescription\":\"One-time charge when the actor starts\",\"eventPriceUsd\":0.035,\"isOneTimeEvent\":true},\"item-parsed\":{\"eventTitle\":\"Item parsed\",\"eventDescription\":\"Charged for each feed item extracted\",\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.00115},\"BRONZE\":{\"tieredEventPriceUsd\":0.001},\"SILVER\":{\"tieredEventPriceUsd\":0.00078},\"GOLD\":{\"tieredEventPriceUsd\":0.0006}},\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "website change monitor",
+    "title": "Website Change Monitor & Diff Tracker",
+    "url": "https://apify.com/ryanclinton/website-change-monitor",
+    "users30d": 12,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05},\"site-monitored\":{\"eventTitle\":\"Site monitored\",\"eventDescription\":\"Charged per website monitored for changes. Includes SHA-256 content hashing, line-by-line diff generation, and persistent state tracking.\",\"isOneTimeEvent\":false,\"isPrimaryEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.1},\"BRONZE\":{\"tieredEventPriceUsd\":0.047},\"SILVER\":{\"tieredEventPriceUsd\":0.035},\"GOLD\":{\"tieredEventPriceUsd\":0.024}}}}"
+  },
+  {
+    "query": "website change monitor",
+    "title": "Website Screenshot Generator",
+    "url": "https://apify.com/apify/screenshot-url",
+    "users30d": 2553,
+    "rating": 3.8783932885839865,
+    "reviews": 20,
+    "pricing": "FREE",
+    "events": "null"
+  },
+  {
+    "query": "website change monitor",
+    "title": "Wayback Machine Scraper - Track Website Changes Over Time",
+    "url": "https://apify.com/ryanclinton/wayback-machine-search",
+    "users30d": 34,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"snapshot-fetched\":{\"eventTitle\":\"Snapshot fetched\",\"eventDescription\":\"Charged per Wayback Machine archive snapshot record retrieved.\",\"isOneTimeEvent\":false,\"isPrimaryEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.0035},\"BRONZE\":{\"tieredEventPriceUsd\":0.001645},\"SILVER\":{\"tieredEventPriceUsd\":0.001225},\"GOLD\":{\"tieredEventPriceUsd\":0.00084}}},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05}}"
+  },
+  {
+    "query": "greenhouse jobs",
+    "title": "Greenhouse Jobs API",
+    "url": "https://apify.com/fantastic-jobs/greenhouse-jobs-api",
+    "users30d": 105,
+    "rating": 3,
+    "reviews": 1,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"job\",\"eventDescription\":\"Single job in the default dataset.\",\"isPrimaryEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.002},\"BRONZE\":{\"tieredEventPriceUsd\":0.002},\"SILVER\":{\"tieredEventPriceUsd\":0.0012},\"GOLD\":{\"tieredEventPriceUsd\":0.0012}}}}"
+  },
+  {
+    "query": "greenhouse jobs",
+    "title": "Greenhouse Jobs Scraper & API",
+    "url": "https://apify.com/jobo.world/greenhouse-jobs-scraper-api",
+    "users30d": 30,
+    "rating": 5,
+    "reviews": 1,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"job\",\"eventDescription\":\"Single job in the default dataset.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.004},\"BRONZE\":{\"tieredEventPriceUsd\":0.0031},\"SILVER\":{\"tieredEventPriceUsd\":0.0022},\"GOLD\":{\"tieredEventPriceUsd\":0.0013}},\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "greenhouse jobs",
+    "title": "Greenhouse Jobs Scraper — Salaries & Descriptions",
+    "url": "https://apify.com/automation-lab/greenhouse-jobs-scraper",
+    "users30d": 26,
+    "rating": 4,
+    "reviews": 1,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"start\":{\"eventTitle\":\"Run started\",\"eventDescription\":\"One-time charge when the scraper starts.\",\"eventPriceUsd\":0.01,\"isOneTimeEvent\":true},\"job-scraped\":{\"eventTitle\":\"Job scraped\",\"eventDescription\":\"Per job listing extracted and saved to dataset.\",\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.002},\"BRONZE\":{\"tieredEventPriceUsd\":0.0015},\"SILVER\":{\"tieredEventPriceUsd\":0.001},\"GOLD\":{\"tieredEventPriceUsd\":0.00075}},\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "broken link",
+    "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+    "url": "https://apify.com/khadinakbar/broken-link-checker",
+    "users30d": 40,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"eventPriceUsd\":5E-05,\"isOneTimeEvent\":true},\"link-checked\":{\"eventTitle\":\"Link checked\",\"eventDescription\":\"Charged for each unique URL verified, including HEAD/GET requests, redirect tracing, and failure classification.\",\"eventPriceUsd\":0.001,\"isPrimaryEvent\":true,\"isOneTimeEvent\":false}}"
+  },
+  {
+    "query": "broken link",
+    "title": "Ahrefs All-in-One SEO Scraper - DR, Backlinks, Keywords",
+    "url": "https://apify.com/pro100chok/ahrefs-seo-tools",
+    "users30d": 232,
+    "rating": 3.549565680074335,
+    "reviews": 5,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.005},\"BRONZE\":{\"tieredEventPriceUsd\":0.005},\"SILVER\":{\"tieredEventPriceUsd\":0.0045},\"GOLD\":{\"tieredEventPriceUsd\":0.004}},\"isPrimaryEvent\":true},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05}}"
+  },
+  {
+    "query": "broken link",
+    "title": "Ahrefs Scraper — Backlinks, Traffic, Keywords & AI Visibility",
+    "url": "https://apify.com/trakk/ahrefs-seo-scraper",
+    "users30d": 556,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"Result\",\"eventDescription\":\"One website or keyword result.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.0036,\"isPrimaryEvent\":true},\"sitemap-url\":{\"eventTitle\":\"Sitemap URL\",\"eventDescription\":\"Each URL exported from a sites sitemap.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.0004}}"
+  },
+  {
+    "query": "robots txt",
+    "title": "Robots Txt Audit",
+    "url": "https://apify.com/apage/robots-txt-audit",
+    "users30d": 1,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.005,\"isPrimaryEvent\":true},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":0.005}}"
+  },
+  {
+    "query": "robots txt",
+    "title": "Robots Txt Analyzer",
+    "url": "https://apify.com/zerobreak/robots-txt-analyzer",
+    "users30d": 1,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05},\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.00099,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "robots txt",
+    "title": "Seo Robots Txt Checker",
+    "url": "https://apify.com/eichan/seo-robots-txt-checker",
+    "users30d": 1,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"eventPriceUsd\":0.01,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "website content crawler",
+    "title": "Website Content Crawler",
+    "url": "https://apify.com/apify/website-content-crawler",
+    "users30d": 12043,
+    "rating": 4.592320421584426,
+    "reviews": 235,
+    "pricing": "FREE",
+    "events": "null"
+  },
+  {
+    "query": "website content crawler",
+    "title": "Website Content Crawler",
+    "url": "https://apify.com/pumpkinapi/website-content-crawler",
+    "users30d": 440,
+    "rating": 5,
+    "reviews": 2,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05},\"page\":{\"eventTitle\":\"Page\",\"eventDescription\":\"One page of a website saved with its text, as one row or split into chunks. Chunks, the shared menu and footer text, and notices are free.\",\"isOneTimeEvent\":false,\"isPrimaryEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.003},\"BRONZE\":{\"tieredEventPriceUsd\":0.0027},\"SILVER\":{\"tieredEventPriceUsd\":0.0024},\"GOLD\":{\"tieredEventPriceUsd\":0.0021000000000000003}}}}"
+  },
+  {
+    "query": "website content crawler",
+    "title": "Fast Website Content Crawler",
+    "url": "https://apify.com/6sigmag/fast-website-content-crawler",
+    "users30d": 106,
+    "rating": 4.901418590329143,
+    "reviews": 7,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":0.0015},\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.003,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "open data",
+    "title": "Company Domain Finder & Website Finder: Name to URL, LinkedIn",
+    "url": "https://apify.com/datagleaner/company-domain-finder",
+    "users30d": 86,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"domain-found\":{\"eventTitle\":\"Website found\",\"eventDescription\":\"One company whose official website was found at or above your confidence floor; companies not found are returned free\",\"eventPriceUsd\":0.001,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "open data",
+    "title": "Mexico Company Data — DENUE Business Directory (5M+)",
+    "url": "https://apify.com/foxlabs/mexico-denue-company-data",
+    "users30d": 3,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05},\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.004,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "open data",
+    "title": "US New Business Leads 💰$4/1K — Newly Registered Companies",
+    "url": "https://apify.com/lergassy/us-business-filings",
+    "users30d": 38,
+    "rating": 5,
+    "reviews": 3,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"lead\":{\"eventTitle\":\"Lead\",\"eventDescription\":\"One new business record returned. Error rows are free.\",\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.004},\"BRONZE\":{\"tieredEventPriceUsd\":0.0036},\"SILVER\":{\"tieredEventPriceUsd\":0.0032},\"GOLD\":{\"tieredEventPriceUsd\":0.0028}},\"isPrimaryEvent\":true},\"contact-check\":{\"eventTitle\":\"Add-on: contact check\",\"eventDescription\":\"Phone number and e-mail domain checked for a lead.\",\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.003},\"BRONZE\":{\"tieredEventPriceUsd\":0.0027},\"SILVER\":{\"tieredEventPriceUsd\":0.0024},\"GOLD\":{\"tieredEventPriceUsd\":0.0021}}}}"
+  },
+  {
+    "query": "mcp server",
+    "title": "ESPN MCP Server: live scores and sports API",
+    "url": "https://apify.com/mrbridge/espn-mcp-server",
+    "users30d": 115,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"tool-action\":{\"eventTitle\":\"Action Operation\",\"eventDescription\":\"Detailed ESPN data (game summary, player stats, odds, roster, schedule, live scoreboard). Charged for a completed query, including a no-results response. Calls rejected during input validation or by ESPN, and technical failures, are not charged.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.01},\"BRONZE\":{\"tieredEventPriceUsd\":0.009},\"SILVER\":{\"tieredEventPriceUsd\":0.008},\"GOLD\":{\"tieredEventPriceUsd\":0.007}}},\"tool-read\":{\"eventTitle\":\"Read Operation\",\"eventDescription\":\"Reading ESPN data (scores, standings, teams, news, rankings, search). Charged for a completed query, including a no-results response. Calls rejected during input validation or by ESPN, and technical failures, are not charged.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.005},\"BRONZE\":{\"tieredEventPriceUsd\":0.00433},\"SILVER\":{\"tieredEventPriceUsd\":0.00367},\"GOLD\":{\"tieredEventPriceUsd\":0.003}},\"isPrimaryEvent\":true},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":5E-05},\"BRONZE\":{\"tieredEventPriceUsd\":4E-05},\"SILVER\":{\"tieredEventPriceUsd\":4E-05},\"GOLD\":{\"tieredEventPriceUsd\":3E-05}}}}"
+  },
+  {
+    "query": "mcp server",
+    "title": "Airbnb MCP Server — Claude, Cursor & AI Agents",
+    "url": "https://apify.com/makework36/airbnb-mcp-server",
+    "users30d": 39,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05},\"tool-call\":{\"eventTitle\":\"tool-call\",\"eventDescription\":\"Charge per Airbnb search\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.01,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "mcp server",
+    "title": "Latest News MCP Server: news API for AI",
+    "url": "https://apify.com/mrbridge/latest-news-mcp-server",
+    "users30d": 24,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"tool-read\":{\"eventTitle\":\"Tool Read\",\"eventDescription\":\"Standard news/data retrieval from a single source\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.008},\"BRONZE\":{\"tieredEventPriceUsd\":0.007},\"SILVER\":{\"tieredEventPriceUsd\":0.006},\"GOLD\":{\"tieredEventPriceUsd\":0.005}},\"isPrimaryEvent\":true},\"tool-enriched\":{\"eventTitle\":\"Tool Enriched\",\"eventDescription\":\"Aggregated data from multiple sources with enrichment\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.015},\"BRONZE\":{\"tieredEventPriceUsd\":0.01267},\"SILVER\":{\"tieredEventPriceUsd\":0.01033},\"GOLD\":{\"tieredEventPriceUsd\":0.008}}},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":5E-05},\"BRONZE\":{\"tieredEventPriceUsd\":5E-05},\"SILVER\":{\"tieredEventPriceUsd\":4E-05},\"GOLD\":{\"tieredEventPriceUsd\":4E-05}}}}"
+  },
+  {
+    "query": "price monitor",
+    "title": "Google Travel Hotel Prices",
+    "url": "https://apify.com/vittuhy/google-travel-hotel-prices",
+    "users30d": 428,
+    "rating": 5,
+    "reviews": 1,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":0.005},\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"eventPriceUsd\":0.001,\"isPrimaryEvent\":true}}"
+  },
+  {
+    "query": "price monitor",
+    "title": "iHerb Scraper: Search, Products, Reviews & Monitor",
+    "url": "https://apify.com/vaunted/iherb-scraper",
+    "users30d": 62,
+    "rating": 0,
+    "reviews": 0,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-default-dataset-item\":{\"eventTitle\":\"item\",\"eventDescription\":\"Single item in the default dataset.\",\"isOneTimeEvent\":false,\"eventPriceUsd\":0.0005,\"isPrimaryEvent\":true},\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05}}"
+  },
+  {
+    "query": "price monitor",
+    "title": "Amazon Scraper - Products, Prices, Deals & Ratings",
+    "url": "https://apify.com/thirdwatch/amazon-product-scraper",
+    "users30d": 49,
+    "rating": 5,
+    "reviews": 1,
+    "pricing": "PAY_PER_EVENT",
+    "events": "{\"apify-actor-start\":{\"eventTitle\":\"Actor Start\",\"eventDescription\":\"Charged when the Actor starts running. Number of events charged depends on Actor memory (one event per GB, minimum one event).\",\"isOneTimeEvent\":true,\"eventPriceUsd\":5E-05},\"apify-default-dataset-item\":{\"eventTitle\":\"result\",\"eventDescription\":\"Single result in the default dataset.\",\"isOneTimeEvent\":false,\"eventTieredPricingUsd\":{\"FREE\":{\"tieredEventPriceUsd\":0.002},\"BRONZE\":{\"tieredEventPriceUsd\":0.0017},\"SILVER\":{\"tieredEventPriceUsd\":0.0014},\"GOLD\":{\"tieredEventPriceUsd\":0.0011}},\"isPrimaryEvent\":true}}"
+  }
+]
