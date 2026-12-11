@@ -9,10 +9,13 @@ Actor.on('aborting', async () => { aborting = true; });
 try {
     const { boards, monitorId } = validateInput(await Actor.getInput());
     const store = await Actor.openKeyValueStore('greenhouse-hiring-signals-v1');
+    let firstBoard = true;
     for (const board of boards) {
         if (aborting) break;
         const manager = Actor.getChargingManager();
         if (manager.getPricingInfo().isPayPerEvent && manager.calculateMaxEventChargeCountWithinLimit('board-checked') < 1) { log.info('Maximum charge reached; stopping before the next board'); budgetStopped = true; break; }
+        if (!firstBoard) await new Promise(resolve => setTimeout(resolve, 1000));
+        firstBoard = false;
         try {
             const jobs = await fetchBoard(board);
             const key = stateKey(monitorId, board);

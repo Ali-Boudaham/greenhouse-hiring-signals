@@ -2,8 +2,8 @@
   "$schema": "https://apify.com/schemas/v1/actor.ide.json",
   "actorSpecification": 1,
   "name": "greenhouse-hiring-signals",
-  "title": "Greenhouse Hiring Signals",
-  "description": "Monitor public Greenhouse job boards for changes.",
+  "title": "Greenhouse Jobs Monitor: Hiring Signals & Changes",
+  "description": "Track public Greenhouse job boards for new, changed and missing job postings. Compare each board with its last successful check and export structured hiring signals for recruiting, research and automation.",
   "version": "0.0",
   "buildTag": "latest",
   "meta": {
