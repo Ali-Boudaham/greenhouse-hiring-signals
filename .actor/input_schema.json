@@ -10,7 +10,8 @@
       "editor": "stringList",
       "prefill": [
         "gitlab"
-      ]
+      ],
+      "maxItems": 50
     },
     "monitorId": {
       "title": "Monitor ID",

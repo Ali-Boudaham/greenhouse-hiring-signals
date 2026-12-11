@@ -1,6 +1,6 @@
 # Greenhouse Hiring Signals
 
-Prototype for tracking public Greenhouse job boards. Enter board tokens and run it on a schedule to see job postings added, changed or absent since the last successful check. The first run creates a baseline. A posting absent from a later response is **not necessarily filled**.
+Track public Greenhouse job boards. Enter board tokens and run it on a schedule to see job postings added, changed or absent since the last successful check. The first run creates a baseline. A posting absent from a later response is **not necessarily filled**.
 
 ## Input
 
@@ -20,7 +20,7 @@ The Actor reads the public Greenhouse API only, without browser, login or proxy.
 
 ## Pricing status
 
-This is an unpublished prototype. The proposed charge is one `board-checked` event per successfully delivered board summary; the price and spending-limit behavior are not yet verified on the platform. Failed board requests are not billed by this event. Actual costs, payment setup and final price remain to be established.
+There is currently no creator fee. Apify platform usage charges may apply to your account. Pay-per-event pricing may be introduced later; any change will be shown on the Actor pricing page.
 
 ## FAQs
 
@@ -35,3 +35,4 @@ This is an unpublished prototype. The proposed charge is one `board-checked` eve
 **What if a board fails?** It is logged, its last good baseline remains intact, and processing continues for the other boards. Inspect logs for missing boards.
 
 Not affiliated with Greenhouse or GitLab.
+
