@@ -1,0 +1,32 @@
+name: Watchlist feedback
+description: Tell us what would make your Greenhouse monitoring workflow useful.
+title: "[Feedback]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Never include API tokens, applicant data, personal contact details or private client lists. Public board tokens are optional."
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to monitor?
+      description: Describe the research or automation task and how often you need results.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: How far did you get?
+      options:
+        - Reading the guide
+        - First baseline run
+        - Repeat run
+        - Scheduled watchlist
+    validations:
+      required: true
+  - type: textarea
+    id: blocker
+    attributes:
+      label: What is missing or not working?
+      description: Include desired fields or sanitized errors. A missing posting does not prove a role was filled.
+    validations:
+      required: true
